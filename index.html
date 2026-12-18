@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>献立栄養AI プライバシーポリシー・サポート窓口</title>
+<style>
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  color: #111827;
+  background: #e8edea;
+  font-family: "Hiragino Sans", "Yu Gothic Medium", "Meiryo", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+main {
+  margin: 24px auto;
+  max-width: 780px;
+  background: #ffffff;
+  padding: 36px 40px 32px;
+  border-top: 6px solid #127449;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(17, 24, 39, 0.06);
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #c9d8d0;
+}
+.brand {
+  font-size: 18px;
+  font-weight: 700;
+  color: #072c2c;
+}
+.badge {
+  font-size: 13px;
+  font-weight: 700;
+  color: #126541;
+  background: #e8f4ee;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+h1 {
+  margin: 24px 0 8px;
+  font-size: 26px;
+  line-height: 1.35;
+  color: #072c2c;
+}
+.meta {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: #435951;
+}
+section {
+  padding: 18px 0;
+  border-top: 1px solid #e2ebe6;
+}
+h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  line-height: 1.45;
+  color: #072c2c;
+}
+p {
+  margin: 0 0 10px;
+}
+p:last-child {
+  margin-bottom: 0;
+}
+ul {
+  margin: 8px 0 0;
+  padding-left: 22px;
+}
+li {
+  margin-bottom: 6px;
+}
+a {
+  color: #086348;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: #054532;
+}
+a:focus-visible {
+  outline: 3px solid #ff5f03;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+.support-box {
+  background: #f4f8f6;
+  border: 1px solid #c9d8d0;
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin-top: 8px;
+}
+footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #c9d8d0;
+  font-size: 13px;
+  color: #465d55;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+@media (max-width: 640px) {
+  main {
+    margin: 0;
+    border-radius: 0;
+    padding: 24px 20px 28px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">献立栄養AI</div>
+    <div class="badge">研究用試作版（iOS）</div>
+  </header>
+
+  <h1>プライバシーポリシーおよび試用時のデータ取扱い</h1>
+  <p class="meta">施行日：2026年12月18日 ／ 対象アプリ：献立栄養AI（iOS 試用版）</p>
+
+  <section>
+    <h2>1. 試用の目的と免責事項</h2>
+    <p>本アプリは、献立の相談、食事の記録、栄養価の試算、および説明の分かりやすさを確認するための研究用試作アプリです。</p>
+    <p>試用時は架空の対象者と架空の食事のみで操作してください。ご本人や第三者の実名、病歴、実際の食事記録、個人を特定できる画像は入力しないでください。</p>
+    <p>表示される栄養価は材料と分量に基づく推定値であり、医学的な診断、治療、服薬指導、食物アレルギーの安全判断には使用できません。</p>
+  </section>
+
+  <section>
+    <h2>2. 端末内で扱う情報</h2>
+    <p>対象者の設定、食事記録、相談文、回答、登録したマイレシピは端末内のアプリ専用領域に保存され、栄養計算と文章生成もすべて端末内で実行されます。</p>
+    <p>本アプリが通常の相談内容や食事記録を研究担当者や外部サーバーへ自動送信することはありません。広告配信や広告目的のトラッキングも行いません。</p>
+    <p>お使いの iPhone のバックアップ設定によっては、アプリ内の記録が OS の端末バックアップに含まれる場合があります。</p>
+  </section>
+
+  <section>
+    <h2>3. 任意の端末内生成モデルの取得</h2>
+    <p>基本的な食事記録や定型の副菜・減塩相談には、追加モデルのダウンロードは不要です。</p>
+    <p>利用者がアプリ内の「使い方と端末内AI」画面で明示的に承諾した場合に限り、Wi-Fi 経由で <a href="https://huggingface.co/ggml-org/gemma-4-E4B-it-GGUF">Hugging Face のモデル配布ページ</a> から固定版の生成モデルデータ（Gemma 4 E4B IT GGUF）を取得します。取得リクエストには IP アドレス等の標準的な通信情報が配布元へ伝わりますが、相談文、食事記録、対象者設定は一切送信しません。配布元における通信情報の取扱いは <a href="https://huggingface.co/privacy">Hugging Face Privacy Policy</a> をご参照ください。</p>
+    <p>取得したモデルファイルはサイズおよび SHA-256 ハッシュ値を照合した上で端末内に保存し、該当フォルダは OS バックアップの対象外に設定されます。</p>
+  </section>
+
+  <section>
+    <h2>4. TestFlight およびフィードバックの共有</h2>
+    <p>Apple の TestFlight を経由して本アプリを試用する場合、招待に使用した氏名・メールアドレス、端末機種・OS バージョン、インストール状況、セッションやクラッシュ情報等を Apple および開発者が確認できる場合があります。また、TestFlight のフィードバック機能で送信されたコメントやスクリーンショットは開発者に共有されます。詳細は <a href="https://testflight.apple.com/">Apple の TestFlight 案内ページ</a> をご確認ください。</p>
+    <p>アプリ内で出力した PDF レポートやスクリーンショット等をご自身で共有・送付される際は、個人を特定できる情報が含まれていないことをご確認の上で送信してください。</p>
+  </section>
+
+  <section>
+    <h2>5. 保存期間・削除手続・試用の終了</h2>
+    <ul>
+      <li><strong>保存期間：</strong>TestFlight 等を通じて任意にご提供いただいたフィードバックや連絡記録は、修士論文研究の完了（2027年3月末）まで保管し、研究完了後に速やかに削除します。</li>
+      <li><strong>端末内の記録削除：</strong>TestFlight でのテスト停止と端末内データの削除は別の操作です。端末から本アプリを削除すると、アプリ内に保存された記録と追加モデルは端末から消去されます。</li>
+      <li><strong>送信済み情報の削除申請：</strong>フィードバック等で送信済みの情報に関する確認・削除のご依頼は、下記のサポート窓口までご連絡ください。</li>
+    </ul>
+  </section>
+
+  <section id="support">
+    <h2>6. サポート・お問い合わせ窓口</h2>
+    <p>本アプリの操作方法、不具合のご報告、プライバシーおよび送信済みデータの削除に関するお問い合わせは、以下までご連絡ください。</p>
+    <div class="support-box">
+      <p><strong>運営者・研究担当者：</strong>四国大学 経営情報学研究科 清水 祐太</p>
+      <p><strong>連絡先メールアドレス：</strong><a href="mailto:s202603003@shikoku-u.ac.jp">s202603003@shikoku-u.ac.jp</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <span>献立栄養AI（研究用試作版）</span>
+    <span>四国大学 経営情報学研究科</span>
+  </footer>
+</main>
+</body>
+</html>
